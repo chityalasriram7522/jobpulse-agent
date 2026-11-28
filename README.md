@@ -12,7 +12,7 @@
 
 ## 📌 Features
 
-* 🧠 **Gemini AI Matching Engine**: Evaluates unstructured resume text against live job descriptions using `gemini-3.6-flash` with structured Pydantic JSON output.
+* 🧠 Gemini AI Matching Engine**: Evaluates unstructured resume text against live job descriptions using `gemini-3.6-flash` with structured Pydantic JSON output.
 * 🛡️ **Zero Duplicate Memory**: Backed by a local SQLite database (`sent_jobs.db`) to ensure you never receive the same job alert twice.
 * 🌐 **100% Free Live Feeds**: Seamlessly queries live tech job feeds out-of-the-box (no job API key required), with full support for Adzuna India API.
 * 🔒 **Built-in PII Privacy Shield**: Automatically redacts sensitive phone numbers and emails from your resume before sending prompts to the LLM.
