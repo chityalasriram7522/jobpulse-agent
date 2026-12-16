@@ -10,7 +10,7 @@
 
 ---
 
-## 📌 Features
+📌 Features
 
 * 🧠 Gemini AI Matching Engine**: Evaluates unstructured resume text against live job descriptions using `gemini-3.6-flash` with structured Pydantic JSON output.
 * 🛡️ **Zero Duplicate Memory**: Backed by a local SQLite database (`sent_jobs.db`) to ensure you never receive the same job alert twice.
