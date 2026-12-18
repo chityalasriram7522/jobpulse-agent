@@ -6,7 +6,7 @@
 [![Automation](https://img.shields.io/badge/GitHub%20Actions-Daily%20Cron-blueviolet.svg)]()
 [![Delivery](https://img.shields.io/badge/Notifications-Phone%20Push%20%7C%20Telegram-success.svg)]()
 
-> **JobPulse** is a lightweight, production-grade AI agent that runs every morning, fetches fresh developer and internship openings matching your specific resume and preferences, filters out duplicates, and delivers the top 5 curated matches directly to your phone.
+> JobPulse** is a lightweight, production-grade AI agent that runs every morning, fetches fresh developer and internship openings matching your specific resume and preferences, filters out duplicates, and delivers the top 5 curated matches directly to your phone.
 
 ---
 
